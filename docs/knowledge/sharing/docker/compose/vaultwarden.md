@@ -9,6 +9,10 @@ compose更新日期: 2026-11-29
 ## docker-compose
 
 ```yaml
+networks:
+  1panel-network:
+    external: true
+
 services:
   vaultwarden:
     image: vaultwarden/server:${VW_IMAGE_TAG:-latest}
@@ -21,6 +25,8 @@ services:
       TZ: ${TIME_ZONE:-Asia/Shanghai}
       DOMAIN: ${VW_DOMAIN:?Set VW_DOMAIN in .env}
       SIGNUPS_ALLOWED: "${VW_SIGNUPS_ALLOWED:-false}"
+    networks:
+      - 1panel-network
     ports:
       - "127.0.0.1:${VW_HOST_PORT:?Set a free host port in .env}:80"
     volumes:
@@ -54,6 +60,7 @@ VW_SIGNUPS_ALLOWED=false
 
 # 不配置 ADMIN_TOKEN，也不要设置 DISABLE_ADMIN_TOKEN，保持 /admin 关闭。
 # 反代在宿主机或使用 host 网络：上游为 http://127.0.0.1:<宿主机端口>，启用 WebSocket。
-# 反代在独立 bridge 容器：127.0.0.1 不指向宿主机；用专用共享网络及 vaultwarden:80。
+# 1Panel/OpenResty 与 Vaultwarden 同在 1panel-network 时，上游用 http://vaultwarden:80。
+# 共享网络内的容器也能访问服务；临时开放注册前，确保该网络内没有不可信容器。
 # ./data 需定期做加密异机备份，导入真实密码前先试一次恢复。
 ```
