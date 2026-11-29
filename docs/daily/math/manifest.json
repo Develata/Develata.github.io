@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "换一个中间域，生成元的哪条方程会记住它？",
+    "sourceSha256": "2caf5e377507f5a0e0991f2ca2a345cd9ee805f3cb3890adc4be2bab0535a014",
+    "projectionSha256": "f46ae5311bd24ab1dd960afe6bd92f656582a1eaabf0f3f59cacf90e20683056"
+  },
+  {
     "date": "2026-11-28",
     "title": "两个生成元压成一个：哪些系数会让共轭值相撞？",
     "sourceSha256": "dd55dda001bcbb1c5dbda4907a331b3eaa97239ce38fd2e584d91d4566c7ce68",
