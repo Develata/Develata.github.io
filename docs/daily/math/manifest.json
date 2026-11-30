@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "平面上的凸约束若无解，哪三条就能作证？",
+    "sourceSha256": "76e4f22103704a77dbd1a4d5f81c4bb4e76d224e645c850e1f12a16983af982f",
+    "projectionSha256": "716481985bd518f1f0ea66d266737650b7f435bb93a2a089990c4ff50b6e2ea6"
+  },
+  {
     "date": "2026-11-29",
     "title": "换一个中间域，生成元的哪条方程会记住它？",
     "sourceSha256": "2caf5e377507f5a0e0991f2ca2a345cd9ee805f3cb3890adc4be2bab0535a014",
