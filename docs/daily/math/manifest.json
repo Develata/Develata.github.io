@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "环面的两条接缝：局部相容的面色何时能粘回去？",
+    "sourceSha256": "2d297e5b9c77e8207334f0ad70d8b242cb3d6416a63b4d5f2d86dac336d3e465",
+    "projectionSha256": "d162d91f417c7464fe68783de9cd10d222f25c3d2b31c97beb5db18beed7ce27"
+  },
+  {
     "date": "2026-12-01",
     "title": "跨边加色：为什么球面上的三种边色能还原四种面色？",
     "sourceSha256": "ddea1db05fe810938687861573925b4b2bf36dd9a1a0868e9684feb9b5b8c86f",
