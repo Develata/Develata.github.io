@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "同样一次误报，花在哪个观测上最值？",
+    "sourceSha256": "aaf0071bebabec0e27609aecde0b7e3a8565e4c79e5203296d7f27237d7bc252",
+    "projectionSha256": "d59992e29ac17e07b0314e736eab7fe048de5b88fa419d72c6de94f5c37e2659"
+  },
+  {
     "date": "2026-12-02",
     "title": "环面的两条接缝：局部相容的面色何时能粘回去？",
     "sourceSha256": "2d297e5b9c77e8207334f0ad70d8b242cb3d6416a63b4d5f2d86dac336d3e465",
