@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "仪器只报分组：哪些信号可以无损合并？",
+    "sourceSha256": "382ecdb3270402fc64e39a342df424e97de6b74a0abab4f1c8f4235326be5ac3",
+    "projectionSha256": "b462ba0d9c5a4098679e14467d8cf8f02e988200d0126b4bdd23b474db0a09e9"
+  },
+  {
     "date": "2026-12-04",
     "title": "同样一次误报，花在哪个观测上最值？",
     "sourceSha256": "aaf0071bebabec0e27609aecde0b7e3a8565e4c79e5203296d7f27237d7bc252",
