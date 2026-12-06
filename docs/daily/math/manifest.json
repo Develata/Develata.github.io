@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "切走多大的正方形，分拆的两翼才能任意拼回？",
+    "sourceSha256": "7e3de8449b312d611b0742a96788c39278f05563233b60f96debee08ab8e0061",
+    "projectionSha256": "039f9b9422f1678a36b7792ebc6798962f8d8e2b41034d802ebf1c1d2cf732c6"
+  },
+  {
     "date": "2026-12-05",
     "title": "仪器只报分组：哪些信号可以无损合并？",
     "sourceSha256": "382ecdb3270402fc64e39a342df424e97de6b74a0abab4f1c8f4235326be5ac3",
