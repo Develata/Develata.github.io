@@ -70,3 +70,32 @@ Review the current repository's AGENTS.md and any sessions or logs already suppl
 ```text
 Review the current repository's recent CI history and workflow definitions. If you cannot access run history, report configuration-based candidates separately and do not estimate savings without a defensible basis. Separate queue time, elapsed time on the critical path, and total runner-minutes across jobs. Look for duplicate runs, cache misses, triggers on unrelated changes, and avoidable serialization. Rank proposals by estimated runner-minutes saved per day. State the frequency, estimation method, expected effect on feedback time, and risk of missing checks. Prefer improvements that preserve existing coverage and gates. Do not modify CI or report estimated savings as measured results.
 ```
+
+## Agent 指令与 Skill
+
+### 11. 用盲测判断哪些指令值得保留
+
+给需要清理整套 Agent 指令的仓库用；只想检验一条规则，前面的第 9 条就够了。涉及付费跑分或改动仓库门禁时，先明确授权与预算。
+
+```text
+Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
+
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+```
