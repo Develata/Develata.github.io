@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "一棵星有两种根，为什么不能各取一半？",
+    "sourceSha256": "1c4bb81d29a7bdbb01c7d6a835a2e70d79ccae79bf56e19ba5224e578fb0270e",
+    "projectionSha256": "8a70421d238fa1322ba061f77bddbe5b5f682f58dc330e664df30d172677d086"
+  },
+  {
     "date": "2026-12-07",
     "title": "为什么一串互异奇数能还原一幅对称分拆图？",
     "sourceSha256": "251f2088a260bd7a3781db7f79ef391764b6994be9a60413253e9ef75f8bc63e",
