@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "从一半到五成零一，为什么码本突然要指数增长？",
+    "sourceSha256": "889a1bb411b7102140eb7c484bdbf7200326cbfeb4b6ef2274dbfd81de899bdc",
+    "projectionSha256": "3309790c68cf8581081086cb1967ff0e5346249920d0e2315a72517c7d2d4bbc"
+  },
+  {
     "date": "2026-12-10",
     "title": "留住九成概率，最少要给多少条消息编号？",
     "sourceSha256": "03b6b41e13bacf50dd35cefbcc85b60a49f1441d19c71c8ee26102e5bc12f2c7",
