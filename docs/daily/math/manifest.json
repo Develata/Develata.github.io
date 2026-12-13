@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "一阶公式能认出两点之间有路吗？",
+    "sourceSha256": "a435136aa495775056a57bfc39c4ff4d87cafc4a05ca565d04ce4c17da5cadd3",
+    "projectionSha256": "6f5d268061d7fd3e6e1277438cc9a597e3300065a367fce518bf1b432d0d1268"
+  },
+  {
     "date": "2026-12-12",
     "title": "三个集合何时长成一朵向日葵？",
     "sourceSha256": "28e8102edd9ab4c4048e0cb324f49eb90d176d628ec6693d0bc6718dbd47b7ed",
