@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "一个长圈，两个短圈：几层量词能看出断开？",
+    "sourceSha256": "b432b107ce58c783566d95d507032a3e67a537a8d4d715ebc26c5fc0d992b812",
+    "projectionSha256": "4fdb91aca1f098a4e8493482da12ae23e7c371a190693b49f1b4ce524f908fdb"
+  },
+  {
     "date": "2026-12-13",
     "title": "一阶公式能认出两点之间有路吗？",
     "sourceSha256": "a435136aa495775056a57bfc39c4ff4d87cafc4a05ca565d04ce4c17da5cadd3",
