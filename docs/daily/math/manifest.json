@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "模 5 的 2，为什么要用模 25 的 7 来代表？",
+    "sourceSha256": "d07a03a20655bb5e3a7e874e7528313f8b5260a0ec14b45893e5bd343c1739b0",
+    "projectionSha256": "8917d09c2f9bb0d0563f8457d24a718a44352c4a0f4b69ebf0de842ace42c176"
+  },
+  {
     "date": "2026-12-16",
     "title": "三角形数趋于泊松，为什么三角形对数却跳过了 2？",
     "sourceSha256": "cbcac1ecb1ba0fb7a49d5b21444726ed7c9ce47b7474a76f02e364f25c1c61ed",
