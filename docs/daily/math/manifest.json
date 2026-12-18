@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "两个 1 相加，为什么会向高位进 4？",
+    "sourceSha256": "c5c26e04e9d21674f942c805687d8ccc34e869705c07effaef0bd30a5bf6837f",
+    "projectionSha256": "1fdd2edc901253576c08af010e3710da208562031b6b5b609bbe322875bd9aa1"
+  },
+  {
     "date": "2026-12-17",
     "title": "模 5 的 2，为什么要用模 25 的 7 来代表？",
     "sourceSha256": "d07a03a20655bb5e3a7e874e7528313f8b5260a0ec14b45893e5bd343c1739b0",
