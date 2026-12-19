@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "把 3 换成 −3，三角形的边界怎么消失了？",
+    "sourceSha256": "dcb0cd3c911e8d0aa476ce5da7f559f123360a41c041211040895d8e359ad2a6",
+    "projectionSha256": "192de90a5ccc3172657630ba16b0791eaba2714cbfbd9e7d7f3189d577a30c6e"
+  },
+  {
     "date": "2026-12-18",
     "title": "两个 1 相加，为什么会向高位进 4？",
     "sourceSha256": "c5c26e04e9d21674f942c805687d8ccc34e869705c07effaef0bd30a5bf6837f",
