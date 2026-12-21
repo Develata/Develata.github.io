@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "只留 n 个方向，混合坐标能胜过截断吗？",
+    "sourceSha256": "34e6bbdf2979028aa1d93cd33c99e097369ab9e82b9cebd82748066e27bf74c7",
+    "projectionSha256": "419767703073517e77d0b466278a4b3ad426043fe0557cea7b914aff7ee55605"
+  },
+  {
     "date": "2026-12-20",
     "title": "每个坐标都趋于零，能量去了哪里？",
     "sourceSha256": "7da79eef698fef0cbf0ae98eefa5a8e44ebdcd4e3f5c500a13deda85c5bf18b9",
