@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "圆柱上的平移都保面积，为什么只有一个方向有 Hamilton 函数？",
+    "sourceSha256": "e3180b481afa03ba610e7f728225457806f9581c0ad66c3e54d5b711552f4fb0",
+    "projectionSha256": "5f2600765c33e2f124f069cba236d0bfd369f325b44be0291a746c91d90fc926"
+  },
+  {
     "date": "2026-12-21",
     "title": "只留 n 个方向，混合坐标能胜过截断吗？",
     "sourceSha256": "34e6bbdf2979028aa1d93cd33c99e097369ab9e82b9cebd82748066e27bf74c7",
