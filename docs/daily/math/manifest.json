@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "环面上的平均漂移为零，一粒尘埃还能一直绕圈吗？",
+    "sourceSha256": "d8ab31c5239295636b8cbefb9eb0e95e94e9059bf9a4da22c6897cb8b87b4273",
+    "projectionSha256": "6a81e03beb333a7c92310e8f3903b7a0ad667c00ed518c91fca2dec487eea0af"
+  },
+  {
     "date": "2026-12-22",
     "title": "圆柱上的平移都保面积，为什么只有一个方向有 Hamilton 函数？",
     "sourceSha256": "e3180b481afa03ba610e7f728225457806f9581c0ad66c3e54d5b711552f4fb0",
