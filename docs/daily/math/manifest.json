@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "一颗骰子能掷出 8，为什么两颗的和毫无破绽？",
+    "sourceSha256": "dd6bba8e573df829de7dfa83e628054b71264743dc340b07aa2e66d0b027961b",
+    "projectionSha256": "70ad509e46c18424e609bd0975aa4a4332b4e254ae8a628916525364a349d81d"
+  },
+  {
     "date": "2026-12-23",
     "title": "环面上的平均漂移为零，一粒尘埃还能一直绕圈吗？",
     "sourceSha256": "d8ab31c5239295636b8cbefb9eb0e95e94e9059bf9a4da22c6897cb8b87b4273",
