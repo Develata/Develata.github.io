@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "同一条零概率直线，为什么左半段占一半，又占十二分之五？",
+    "sourceSha256": "a14deb0a384ca7a74fc4907a4fe8418a936f98e169753189482e9e2b12d72b0a",
+    "projectionSha256": "0ccda56bc978018b61d5982fd63efe159555881f688a7b0ad55ee51c03a43cb6"
+  },
+  {
     "date": "2026-12-27",
     "title": "一颗骰子能掷出 8，为什么两颗的和毫无破绽？",
     "sourceSha256": "dd6bba8e573df829de7dfa83e628054b71264743dc340b07aa2e66d0b027961b",
