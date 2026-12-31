@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "抹去无穷小，为什么必须先限制乘数？",
+    "sourceSha256": "74a47265b6767529619ba631372abd2803e8882c623899c8558e2f0617cd5100",
+    "projectionSha256": "6386ebaaddc129174990b048cfa40076ced457b17d684b29bad14cbd81d66a02"
+  },
+  {
     "date": "2026-12-30",
     "title": "实数已经完备，为什么还能添进一个正无穷小？",
     "sourceSha256": "86565dfb7952fb61b7422c5dd77291cbe3f2cc90475a2ce949fafcf28a2f1f62",
